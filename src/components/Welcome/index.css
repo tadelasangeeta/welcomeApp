@@ -1,0 +1,38 @@
+/* Write your CSS here */
+.container {
+  height: 100vh;
+
+  background-color: #1e293b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  color: #f0bb03;
+  font-size: 60px;
+  font-family: 'Bree Serif';
+}
+@media screen and (min-width: 768px) {
+  .heading {
+    font-size: 96px;
+  }
+}
+.message {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 24px;
+}
+@media screen and (min-width: 768px) {
+  .message {
+    font-size: 36px;
+  }
+}
+.button {
+  height: 30px;
+  width: 80px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  font-family: 'Bree Serif';
+}
